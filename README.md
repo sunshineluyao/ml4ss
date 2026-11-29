@@ -6,6 +6,10 @@ Instructor and maintainer: **Luyao (Sunshine) Zhang, Duke Kunshan University**.
 
 ## Start here
 
+## Week 6 · Frontier methods and poster studio
+
+Use the [frontier methods walkthrough](modules/06-frontier-methods/README.md) and the [Google Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_frontier_comparisons.ipynb) to compare conventional and frontier approaches, switch retrieval off and on, and interpret an empirical Pareto frontier. The [team project starter](modules/06-frontier-methods/project-starter/) and [poster studio](collaborative-learning/exhibitions/) link a published comparison to a reproducible repository and an A0 exhibit.
+
 ## Week 5 · Research and Innovation
 
 Match the question to the method in six short exercises. Turn ad titles into measurable inputs, group messages, predict a human label, estimate a Bluesky before-and-after contrast, learn a tax choice in a simulated town, and compare three models on a shared test set. The notebook includes editable controls, worked outputs, and a project-revision example. [Open in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/08-innovation/week05_matching_ml_methods.ipynb) · [Read the walkthrough](modules/08-innovation/README.md)
@@ -75,7 +79,7 @@ The tutorial includes motivation, philosophical and mathematical definitions, ps
 | `modules/03-prediction/` | Week 3 robot completion and held-out evaluation. |
 | `modules/04-causal-inference/` | Week 4 difference-in-differences, causal graphs and a comparison with prediction. |
 | [05 Optimization](modules/05-optimization/README.md) | From the [Week 5 tax exercise](modules/08-innovation/README.md) to a sequential lending policy with EconGym, Gymnasium, and PPO. [Open in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/05-optimization/01_rl_economic_policy_econgym.ipynb) |
-| `modules/06-frontier-methods/` | Future evaluation of emerging methods. |
+| `modules/06-frontier-methods/` | Matched comparisons, trade-offs and the final-project repository starter. |
 | `modules/07-evaluation/` | Week 3 TabArena case and standalone Colab for evaluating prediction methods. |
 | `modules/08-innovation/` | Week 5 tutorial on matching questions to methods and revising a project design. |
 
@@ -97,4 +101,5 @@ The revised Wednesday notebook contains 25 executable cells. The October 28 revi
 
 
 Current Week 1 reading policy: Active research literature uses the rolling window October 27 2024 to October 27 2026, in leading journals or main conference proceedings. Older classics are retained only with a verified Nobel or Turing author exception. Dataset observations, provider instructions, course policies and original-paper bibliographies are source records rather than new reading recommendations. The classroom A2 worksheet records a prediction before Colab and an observed result and revised design after it. The individual reflection is a separate PDF of at most two A4 pages, named netID_LastName_Firstname.pdf, attached to a reply on the Ed reflection post.
+
 

@@ -1,0 +1,15 @@
+{
+  "name": "STATS 201 A0 Poster Starter",
+  "id": "1589046123098756311",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}
