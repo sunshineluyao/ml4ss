@@ -12,8 +12,10 @@ Begin with a familiar social science question. Can a reviewer detect environment
 
 Use the Week 5 walkthrough to fit the title-and-duration classifier: https://github.com/sunshineluyao/ml4ss/tree/main/modules/08-innovation  
 Original publication and annotation release: https://papers.nips.cc/paper_files/paper/2025/file/7fe388e4c36b7d6a2aed2e4629804169-Paper-Datasets_and_Benchmarks_Track.pdf · https://huggingface.co/datasets/climate-nlp/multimodal-oil-gas-benchmark  
-Project repository starter and a filled teaching sample: [Project starter](project-starter/)  
+[Universal project README](project-starter/README.md) · [Course acknowledgement, author contributions and honor pledge](project-starter/Acknowledgement_and_Honor_Pledge.md) · [Worked benchmark example](project-starter/Worked_Example.md)  
 Canva and Figma poster routes: [Exhibition studio](../../collaborative-learning/exhibitions/)
+
+[Week 6 paper guide](Week6_Frontier_Papers.md) gives the full reading list, the comparison in each paper, and the notebook section to open.
 
 ### Run and interpret
 Open the notebook and choose Runtime → Run all. NumPy, pandas and Matplotlib are the only analysis dependencies. Change `max_examples` or `focus`, then rerun from the input cell onward. The raw table, radar profile and frontier should agree. A Pareto result applies only to the options, measurements and constraints supplied. The original paper does not release per-ad predictions in the tables, so this exercise gives descriptive differences, without paired confidence intervals. See the notebook for directions for a team-held prediction file.

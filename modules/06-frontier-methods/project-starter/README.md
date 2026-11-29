@@ -1,49 +1,47 @@
-# [Your project title]
+# [Project title]
 
-[Authors and course submission line.] Submitted to STATS 201 Introduction to Machine Learning for Social Science, instructed by Prof. Luyao (Sunshine) Zhang, Duke Kunshan University.
+## Acknowledgements and author contributions
 
-**Research question.** [Which population, setting and outcome? Who would use this evidence?]  
-**Finding.** [One defensible result with a number, units, test set and uncertainty if available.]  
-**Scope.** [A limitation and a claim your evidence can support.]
+[Credit the people, communities, hosts, funders, data creators, and design contributors who supported this work, as applicable. Identify what each contributed and include any requested attribution.]
 
-## Find the evidence
-| Item | Full URL and exact version | What a reviewer should find |
-|---|---|---|
-| Course-organization GitHub | [URL and commit/tag] | [Code or notebook producing Figure 1] |
-| Course-organization Hugging Face dataset | [URL and immutable revision] | [Card, data/authorized access instructions, schema, units and reuse terms] |
-| Paper and Appendix A diagram | [Paper link and editable draw.io/Excalidraw source link] | [Caption and one figure per page of main text] |
-| Poster | [A0 PDF and editable design/source] | [Same result, date, source and versions] |
+[Name each author and describe their actual contributions. Identify shared roles where appropriate, confirm the wording with the people credited, and use the same contributions on page 1 of the report.]
 
-## Data, measurement and method
-[Name the unit, time window, sample and measurement rule. State data source, provenance, rights and missing populations. Name the empirical purpose. Justify the baseline and the new component. Identify what was held fixed, the metric directions and the resource constraint.]
+## Poster
 
-## Reproduce one result
-1. [Install the actual versioned requirements or open the linked notebook.]
-2. [Load the stated data revision. Specify where a permitted file belongs.]
-3. [Give the exact command or notebook cell. State the expected figure/number with units and numerical tolerance if needed.]
-4. [Record an independent reviewer’s check and date, and any discrepancy.]
+![\[Describe the project poster\]](poster.png)
 
-## Next study
-[Appendix B maintains all six directions: data and measurement, explanation, prediction, causal inference, optimization and frontier methods. For this exhibit, highlight one feasible next comparison with data, a test and an owner. Label any proposed results.]
+[Replace the image beside this README with an export of your poster. Edit its image description and give the full links to the print-ready poster and editable design.]
 
-## Acknowledgements
-[Credit assistance and feedback. Obtain permission before naming a contributor.]
+## Research question and contribution
 
-## Author contributions
-[Use author initials, specific CRediT roles, shared contributions, and author approval. An individual author states their own work.] https://credit.niso.org/contributor-roles/
+[State the question, whom it matters to, and what your study adds. Identify the main finding or clearly mark the project’s current stage.]
 
-## Academic Integrity Pledge
-“I/We affirm that I/we produced and verified this work, credited all sources and contributions, and followed the course requirements for academic integrity, AI use, and data use.”
+## Materials and methods
 
-## Course-project disclaimer
-[Sample wording to adapt truthfully: This work was prepared as a course project at Duke Kunshan University. Interpretations and limitations are the authors’ responsibility.]
+[Describe the evidence, its source and version, the unit of analysis, and any access or reuse conditions. Explain how the design answers the question. Identify the comparison, assumptions, and evaluation criteria where relevant.]
 
-## Responsible AI and Open Science
-[State data permissions, privacy, access/reuse, one risk and a check. Describe validated outputs, revisions and a rerun path. For authorized AI use, identify the tool/model, date, purpose, consequential workflow, accepted or rejected output and human checks. Otherwise state the applicable course declaration truthfully. Document code and data licenses separately.]
+## Findings and limitations
 
-## References
-[Full citations and URLs for original research, data, methods, external assets and any adapted code.]
+[Report the evidence supporting your main claim. Link to the figure, table, or other output that supports it. Explain uncertainty, limitations, and the scope of the conclusion.]
 
-## See one finished example
+## Reproduce or inspect the work
 
-The [worked example](Worked_Example.md) uses [a small plotting script](reproduce_figure.py) and a [completed A0 poster](https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/collaborative-learning/exhibitions/A0_Worked_Example.pdf). Replace the demonstration with your team’s evidence when copying this starter.
+[Link to the report, code, data, design diagram, and other materials used. Give stable versions and explain any access restrictions.]
+
+[State the prerequisites, starting location, exact steps or commands, and the expected output. Explain how a reader can check one result.]
+
+## Future research roadmap
+
+[Describe the next question or test, why it follows from your evidence, and what result would change your interpretation.]
+
+## Responsible AI and open science
+
+[Describe any AI assistance or non-use, human checks, and accountability for the work. Identify which materials can be shared, where to find them, and which restrictions or licenses apply.]
+
+## Disclaimer and integrity statement
+
+[State the project’s purpose and scope. Include the applicable disclaimer and an integrity statement the authors have reviewed and can affirm.]
+
+## References and asset permissions
+
+[Provide full citations and stable URLs or identifiers for sources, tools, and third-party visuals. Record the creator, license or permission, and any modifications where applicable.]
