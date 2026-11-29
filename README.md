@@ -1,105 +1,86 @@
-# Machine Learning for Social Science
+# Does retrieving an example help identify environmental framing in energy advertising?
 
-Interactive computational tutorials for asking consequential social questions, choosing empirical methods, evaluating evidence, and revising a research judgment.
+**Annotated STATS 201 final-project example · Machine Learning for Social Science · Duke Kunshan University · Instructor: Prof. Luyao (Sunshine) Zhang.**
 
-Instructor and maintainer: **Luyao (Sunshine) Zhang, Duke Kunshan University**.
+This teaching example reconstructs a published comparison. Annotations in block quotes show what a team should replace with its own evidence. Open the [blank project starter](modules/06-frontier-methods/project-starter/README.md) for a clean copy.
 
-## Start here
+> **Your title and author note.** State the question, team members, roles and course. For the paper, use “in submission to STATS 201, Machine Learning for Social Science, instructed by Prof. Luyao Zhang.” Link the same versions in your paper, poster and program entry.
 
-## Week 6 · Frontier methods and poster studio
+## Research question and method choice
 
-Use the [frontier methods walkthrough](modules/06-frontier-methods/README.md) and the [Google Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_frontier_comparisons.ipynb) to compare conventional and frontier approaches, switch retrieval off and on, and interpret an empirical Pareto frontier. The [team project starter](modules/06-frontier-methods/project-starter/) and [poster studio](collaborative-learning/exhibitions/) link a published comparison to a reproducible repository and an A0 exhibit.
+Can a model identify the communication frames human reviewers assign to previously unseen energy ads? One unit is an ad, and an ad can carry several labels. The measurement is the reviewers’ definition of a frame. The primary task is prediction. The frontier extension selects a similar example to include in the model’s prompt. The labels describe the ad’s message. An assessment of the company’s environmental performance would require independent evidence.
 
-## Week 5 · Research and Innovation
+> **Match the cheat sheet.** Name who needs the answer, the unit, the empirical purpose, the data fields available when the decision is made, and one observation that could change your interpretation. Add your Appendix A diagram and a caption to your own repository.
 
-Match the question to the method in six short exercises. Turn ad titles into measurable inputs, group messages, predict a human label, estimate a Bluesky before-and-after contrast, learn a tax choice in a simulated town, and compare three models on a shared test set. The notebook includes editable controls, worked outputs, and a project-revision example. [Open in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/08-innovation/week05_matching_ml_methods.ipynb) · [Read the walkthrough](modules/08-innovation/README.md)
+## What changes, what stays fixed, and what we found
 
-## Week 4 · Causal Inference and Midterm Workshop
+Morio and colleagues report results for Qwen2.5-VL-32B with one example, transcript use and the same entity rule. Compare embedding-based example selection off and on, within each platform. In a separate conventional baseline, the course notebook fits a majority-label rule to the published YouTube training counts.
 
-Work through the Card–Krueger minimum-wage survey and a robot-workcell stress test as an economist, or identify and estimate a dose effect from synthetic causal graphs as a computer scientist. Each route includes two 2026 readings, guiding questions and saved figures. [Open in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/04-causal-inference/week04_causal_ml.ipynb) · [Read the walkthrough](modules/04-causal-inference/README.md)
+| Published test split | Retrieval off, micro-F1 (%) | Retrieval on, micro-F1 (%) | Gain (percentage points) |
+| --- | ---: | ---: | ---: |
+| YouTube | 64.0 | 66.2 | +2.2 |
+| Facebook | 59.1 | 70.5 | +11.4 |
 
-## Week 3 · Explanation and Prediction
+Micro-F1 pools all label decisions. Each difference uses the platform’s own split. The platforms have different samples and label schemes. Individual ad predictions would be needed to estimate paired uncertainty. Time, monetary cost and the effect of the ads on viewers were outside this comparison.
 
-A research team needs to know what a recorded label means, how to describe patterns, how to predict outcomes for new cases and how to compare competing methods. These four labs follow those decisions from robot observations and text requests to a benchmark comparison.
+> **Write your own finding.** Identify the exact figure, version, metric directions, baseline and changed component. Say whether each result was published, reproduced from aggregates, newly measured by your team, or proposed.
 
-| Read the walkthrough | What you will learn | Run the lab |
-|---|---|---|
-| [01 Measurement](modules/01-measurement/README.md#week-3-measurement) | Decode a stored answer in its own record. Use two robot frames to see why position 2 can resolve to different reference labels. | [Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/01-measurement/week03_01_robot_measurement.ipynb) |
-| [02 Explanation](modules/02-explanation/README.md) | Turn text into features, group similar requests and judge a proposed theme from cluster sizes and center terms. | [Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/02-explanation/week03_02_unsupervised_explanation.ipynb) |
-| [03 Prediction](modules/03-prediction/README.md) | Fit a classifier using labeled images from other robot runs. Compare a score, decision, reference and baseline on held-out frames. | [Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/03-prediction/week03_03_robot_prediction.ipynb) |
-| [Lab 4 · Evaluation](modules/07-evaluation/README.md) | Compare methods on shared test folds. Read how log loss and balanced accuracy answer different questions and trace one design choice in TabArena. | [Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/07-evaluation/week03_04_tabarena_evaluation.ipynb) |
+## Open the artifacts
 
-Each walkthrough starts with a short learning summary, then traces the algorithm in pseudocode. The guide explains the statistics and plots alongside the results and closes with conclusions and assumptions. Read the saved examples and galleries, expand the code for any cell, and consider a question from another field before running the lab. For Wednesday's paper discussion, see the [TabArena research case](modules/07-evaluation/README.md#research-case--tabarena).
+| What a reviewer needs | Teaching example |
+| --- | --- |
+| Notebook with the baseline, ablation, radar and Pareto cases | [Week 6 Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_frontier_comparisons.ipynb) |
+| Exact code version used to produce the figure | [Pinned course source](https://github.com/sunshineluyao/ml4ss/tree/6953cf0d6b33f5b3b381f3c0536198be87369698/modules/06-frontier-methods/project-starter) |
+| Annotations and data card | [Morio et al.’s pinned Hugging Face release](https://huggingface.co/datasets/climate-nlp/multimodal-oil-gas-benchmark/tree/98c8b5266ae6247f71957f7b8b4ad7919cc7262e) |
+| Editable figure script and poster | [Figure script](modules/06-frontier-methods/project-starter/reproduce_figure.py) · [worked A0 poster](collaborative-learning/exhibitions/A0_Worked_Example.pdf) |
+| Poster design and previous example | [Canva and Figma guide](collaborative-learning/exhibitions/README.md) · [Tianji Sun’s historical STATS 201 repository](https://github.com/Rising-Stars-by-Sunshine/Tianji_Sun_Stats201_FinalProject) |
 
-## Week 2 · Multimodal Data and Measurement
+> **Team release.** Supply your own course-organization GitHub URL and commit/tag, the course-organization Hugging Face dataset card and revision, paper PDF, Appendix A diagram, Appendix B roadmap and print-ready A0 poster. Link the original data provider in addition to your team’s authorized release. Carry the acknowledgement, disclaimer and relevant statements into the poster. Replace sample links only when your own files open in a classmate’s account.
 
-[Open the Week 2 notebook in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/01-measurement/01_week2_data_descriptor_release.ipynb)
+## Reproduce Figure 1
 
-Compare actual museum images and catalogue text, inspect what a model similarity score means, then develop your own checked measurement and reusable dataset. The default preview replays verified original-model encodings without a GPU or model download. Three filled project starters cover music, development finance and coastal heritage; the [Measurement guide](modules/01-measurement/README.md) supplies the recent publication-linked menu, plain-language governance definitions and review/release workflow.
+From the root of a local copy of this example branch, run the commands below. The script uses Matplotlib. It reads the displayed, published aggregates directly, so this figure can be checked without model weights, video files or an API key.
 
-Weekly reflections are individual. Canvas tools randomize the temporary classroom groups each day. By Sunday November 8, 2026, 23:00 China Standard Time, update your proposal and link actual readable dataset v0.1 under the instructor-confirmed course organization. The reflection remains at most two A4 pages, Times New Roman 12 pt, with one project figure. The shared assistant preview adds no deployment requirement.
+```sh
+python -m pip install matplotlib
+python modules/06-frontier-methods/project-starter/reproduce_figure.py
+```
 
+The script writes `retrieval_comparison.svg` and `retrieval_comparison.pdf` in the current directory. Check that the printed gains are 2.2 and 11.4 percentage points. Compare the labels and units against Table 3 of the paper. To reproduce the separate YouTube training-majority result, open the linked notebook and run sections 0–1. The expected pooled micro-F1 is 56.9%.
 
-[Open the revised Week 1 Wednesday notebook in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/00-foundations/02_week1_research_innovation.ipynb)
+> **Independent check.** Ask another team to run one step. Record the artifact, data revision, command, expected and observed value, reviewer and date with their permission. For your project, pin the software versions you actually used. This teaching example makes no claim about a student peer sign-off.
 
-Wednesday Research addresses Monday's feedback on originality, empirical design and data access before the Innovation canvas. It adds a seven-resource publication-linked data catalog, three small real-data excerpts and a research-design form. See [the Foundations guide](modules/00-foundations/README.md) for the distinction between observed data, published summaries and synthetic tutorials, access conditions, provenance and the short visual reflection.
+## Future research roadmap (Appendix B)
 
+| Direction | Next question and evidence to obtain |
+| --- | --- |
+| Data and measurement | Do two independent coders identify the same frame? Double-code a sample and adjudicate disagreements. |
+| Explanation | Which frames frequently co-occur? Inspect stable groups of ads and read individual examples. |
+| Prediction | Does the gain persist for an unseen advertiser? Hold out entire advertisers and compare the same methods on the same ads. |
+| Causal inference | Would exposure to a different message change a viewer’s belief? Specify the intervention, outcome and defensible comparison before collecting responses. |
+| Optimization | With a fixed reviewer-hour allowance, which ads should a reviewer screen? State the cost of a missed frame and test a review policy against a simple rule. |
+| Frontier methods | Does the choice of retrieved example help across advertisers? Hold the model and budget fixed, vary retrieval, and collect paired outputs and latency. |
 
-[Open the Week 1 Day 1 notebook in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/00-foundations/01_questions_evidence_methods.ipynb)
+> **Own the next test.** In your team’s paper identify why the primary method is the best fit, what a successful extension would contribute, who could benefit, and which evidence would justify revising the choice. Give the chosen next test an owner and a date. Use peer comments from the UN-style roundtable to justify one change.
 
-1. Save a notebook copy in Drive.
-2. Read the opening purpose and learning-objective map; work individually or in a group of 1–3.
-3. Complete the student-input forms in Parts 1–3. In Part 3, run each filled teaching example, read its printed output, replace the example with your own checked work, and rerun the inline review. No ZIP or file download is required.
+## Acknowledgements and author contributions
 
-## The Day 1 investigation
+The empirical benchmark, expert annotation and model evaluations are the work of Morio, Rowlands, Stammbach, Manning and Henderson. The STATS 201 teaching example supplies the arithmetic, reproducible figure and classroom interpretation.
 
-The notebook has exactly three top-level parts, with numbered subsections:
+> **Replace with actual credits.** Acknowledge peers, hosts, data creators and design assistance where appropriate. State each team member’s contribution on page 1 and in this README. Use roles such as conceptualization, curation, software, validation, visualization and writing only where they apply. Confirm names and roles with the people credited. [CRediT contributor roles](https://credit.niso.org/contributor-roles/)
 
-| Part | Student activity | What changes |
-|---|---|---|
-| 1. Learn and experiment with research methods | Read the concepts; record an initial question and expectation; change proxy noise, budget share, or seed. | A shared 600-person simulation and its numerical results. |
-| 2. Discover and verify literature on your question | Change the topic, comparison topic, year range, retrieval cap, or source mode; inspect and verify records. | Bibliographic discovery and literature charts. |
-| 3. Explain, reflect, and display your investigation | Replace filled examples with your finding, revision, next step, innovation canvas, manual audit, and two original-source checks. | Your responses print below each cell and appear together in the final inline review. |
+## Academic integrity, responsible AI, open science and disclaimer
 
-Every section identifies **READ & LEARN**, **STUDENT INPUT**, **RUN & OBSERVE**, or **HUMAN CHECK**. All 26 form fields have definitions, defaults, allowed values, examples, and expected effects. The package guide explains NumPy, pandas, Matplotlib, scikit-learn, IPython, the standard-library tools, and alternatives linked to official documentation.
+**Teaching-example status.** This example accompanies a Duke Kunshan University course. The published test results belong to the cited authors. The proposed studies in the roadmap have not been run.
 
-`TOPIC` changes literature discovery. `PURPOSE` and `CONTEXT` record the student's intended purpose and setting; they do not select a model or apply a geographic filter. All numerical methods use the common simulated case. For a controlled experiment, change one parameter and keep the seed fixed.
+**Data and reuse.** The authors license their **annotations** under CC BY-NC 4.0. The underlying videos have separate rights. This example redisplays aggregate results and links to the data card. The MIT code license applies to the course repository’s code. Review reuse terms separately for your data, paper, icons, poster assets and logos.
 
-After changing an analysis setting, run all cells. After changing only Part 3 text, run each edited input cell and the final inline review. The review detects stale analysis settings. Example text and source/search statuses are clearly labeled; students must replace the examples and perform their own checks. If saving or downloading is unavailable, copy displayed responses and required figures into the course-approved submission channel before closing the session. When saving is available, retain an instructor-accessible Colab copy with outputs.
+**Verification and AI-use statement.** AI assistance was used to draft this example README. The figure arithmetic can be checked against Table 3. The notebook uses published results for the named models. Running this sample does not call those services.
 
-The tutorial includes motivation, philosophical and mathematical definitions, pseudocode, executable CPU examples, real literature metadata, visualization outputs, guiding questions, and a recorded investigation. Its numerical data are explicitly synthetic. Automated literature method labels require human verification. Database-wide trend counts are distinguished from the distribution of a retrieved sample. Frontier papers are inspected; their large models are not executed in this Day 1 tutorial.
+> **Team statements.** Disclose the tools, dates, purposes, consequential outputs, and actual human verification or give a truthful no-use statement. State privacy, permitted access, reproducibility steps and limitations. Add the course-project disclaimer and your team’s integrity pledge after every author has verified it. The sample is not a pledge made on behalf of students.
 
-## Modules
+**Course pledge template.** “I/We affirm that I/we produced and verified this work, credited all sources and contributions, and followed the course requirements for academic integrity, AI use, and data use.”
 
-| Folder | Purpose |
-|---|---|
-| `modules/00-foundations/` | Questions, evidence, and methods. Day 1 notebook available. |
-| `modules/01-measurement/` | Week 2 multimodal measurement, dataset critique and data-descriptor release. |
-| `modules/02-explanation/` | Week 3 methods lab, including unlabeled text clustering. |
-| `modules/03-prediction/` | Week 3 robot completion and held-out evaluation. |
-| `modules/04-causal-inference/` | Week 4 difference-in-differences, causal graphs and a comparison with prediction. |
-| [05 Optimization](modules/05-optimization/README.md) | From the [Week 5 tax exercise](modules/08-innovation/README.md) to a sequential lending policy with EconGym, Gymnasium, and PPO. [Open in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/05-optimization/01_rl_economic_policy_econgym.ipynb) |
-| `modules/06-frontier-methods/` | Matched comparisons, trade-offs and the final-project repository starter. |
-| `modules/07-evaluation/` | Week 3 TabArena case and standalone Colab for evaluating prediction methods. |
-| `modules/08-innovation/` | Week 5 tutorial on matching questions to methods and revising a project design. |
+## Reference
 
-`collaborative-learning/` reserves notebook locations for think-pair-share, workshops, symposia, exhibitions, peer review, reflection activities, and certificates. These directories are structural placeholders, not claims that those tutorials are released.
-
-## Repository scope
-
-This repository contains interactive code notebooks and supporting repository structure. Course slides, agendas, release packages, student submissions, reflections, grades, and identifiable education-study records belong in the course's approved communication and storage channels.
-
-## Reuse and sources
-
-Original executable code is MIT licensed. Original instructional prose and original conceptual visualizations in the notebooks are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAlex bibliographic metadata are CC0; linked publications and any third-party materials retain their own licenses. The notebook records source URLs and retrieval times. Cite individual scholarly sources as well as this teaching resource when appropriate.
-
-## Environment and verification
-
-The core uses Python, NumPy, pandas, Matplotlib, scikit-learn, and IPython, all normally present in Colab. `requirements.txt` provides compatible local installation ranges. No hosted generative-AI account or GPU is required. Network retrieval is optional because the notebook embeds a dated metadata sample. A zero-match fallback remains visible and does not fabricate sources.
-
-The revised Wednesday notebook contains 25 executable cells. The October 28 revision was executed locally in real in-process IPython with zero cell errors and saved rich/text outputs. Focused checks cover filled Part 3 defaults, immediate printed responses, the complete inline review, edited answer/canvas/audit/source refresh including Unicode, cleared-field status, all four stale-analysis guards, and absence of ZIP creation. Execution inside a signed-in hosted Google Colab runtime was not performed.
-
-
-Current Week 1 reading policy: Active research literature uses the rolling window October 27 2024 to October 27 2026, in leading journals or main conference proceedings. Older classics are retained only with a verified Nobel or Turing author exception. Dataset observations, provider instructions, course policies and original-paper bibliographies are source records rather than new reading recommendations. The classroom A2 worksheet records a prediction before Colab and an observed result and revised design after it. The individual reflection is a separate PDF of at most two A4 pages, named netID_LastName_Firstname.pdf, attached to a reply on the Ed reflection post.
-
-
+Morio, G., Rowlands, H., Stammbach, D., Manning, C. D., & Henderson, P. (2025). A Multimodal Benchmark for Framing of Oil & Gas Advertising and Potential Greenwashing Detection. *Advances in Neural Information Processing Systems*, 38, Datasets and Benchmarks Track. Tables 2–4. https://doi.org/10.52202/085713-2956
