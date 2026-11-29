@@ -1,5 +1,7 @@
 # [Your project title]
 
+For a completed example with annotations at each step, open the [student-project example branch](https://github.com/sunshineluyao/ml4ss/blob/final-project-annotated-example/README.md).
+
 [Authors and course submission line.] Submitted to STATS 201 Introduction to Machine Learning for Social Science, instructed by Prof. Luyao (Sunshine) Zhang, Duke Kunshan University.
 
 **Research question.** [Which population, setting and outcome? Who would use this evidence?]  
