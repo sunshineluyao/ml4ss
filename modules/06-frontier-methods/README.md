@@ -19,3 +19,9 @@ Canva and Figma poster routes: [Exhibition studio](../../collaborative-learning/
 Open the notebook and choose Runtime → Run all. NumPy, pandas and Matplotlib are the only analysis dependencies. Change `max_examples` or `focus`, then rerun from the input cell onward. The raw table, radar profile and frontier should agree. A Pareto result applies only to the options, measurements and constraints supplied. The original paper does not release per-ad predictions in the tables, so this exercise gives descriptive differences, without paired confidence intervals. See the notebook for directions for a team-held prediction file.
 
 The [worked A0 poster](https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/collaborative-learning/exhibitions/A0_Worked_Example.pdf) and [reproducible figure](https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/project-starter/reproduce_figure.py) show how to carry one result into the exhibition.
+
+### Use the lesson in a final project
+
+Open the [annotated student-example branch](https://github.com/sunshineluyao/ml4ss/blob/final-project-annotated-example/README.md). Its root README walks through a question, baseline, figure, data revision, roadmap, author contributions and disclosures. Start your own repository from the [blank starter](project-starter/README.md).
+
+For the three-dimensional comparison, [download the self-contained HTML viewer](https://raw.githubusercontent.com/sunshineluyao/ml4ss/week6-frontier-studio/modules/06-frontier-methods/Week6_3D_Method_Comparison.html) and open the saved file in a browser. Rotate the plot, switch the frame or limit the example budget. The table supplies the raw scores and the accessible alternative. The notebook remains the executable source for the analysis.
