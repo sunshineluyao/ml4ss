@@ -1,18 +1,19 @@
-# A0 poster studio: Canva or Figma
+# A0 poster studio
 
-Create one landscape poster, 1189 × 841 mm. Both routes use the same evidence and credits. Open the file for your chosen route and work in a team copy.
+Open a master and make a team copy before changing the poster. Both designs use an A0 landscape page, 1189 × 841 mm, with editable text and a large area for evidence.
 
-**Canva.** Open the class design: https://www.canva.com/design/DAHcQ_6CKvA/view  
-Make a team copy. If the school account cannot duplicate the design, import the included A0_Poster_Master.pdf into Canva, then select the text or shapes to edit. Replace the prompts with your own work. Export as PDF Print and check the page size in the exported file. The Canva master uses a 4494 × 3179 pixel A0-ratio canvas.
+| Editor | Open the master | Start the team version |
+|---|---|---|
+| Canva | https://www.canva.com/d/g3_DHmhSQvcUA-y | Open the design and choose **File → Make a copy**. Export the finished poster as **PDF Print**. |
+| Figma Design | https://www.figma.com/design/UMcYzFg97nLXCoVIBKMOFN?node-id=1-2 | Open the file menu and duplicate it to your drafts. Edit the text layers in the five named groups. Select the outer A0 frame and export it as a **1× PDF**. |
 
-**Figma.** The figma folder contains a local development plugin that creates native editable text, frame and rectangle layers. In Figma Design desktop, open a team design, import figma/manifest.json through Plugins → Development → Import plugin from manifest, then run STATS 201 A0 Poster Starter. Edit the newly selected frame, add the real figure, and export the frame as a 1× PDF. Figma export help: https://help.figma.com/hc/en-us/articles/13402894554519-Export-formats-and-settings-for-static-designs
+### Revise the poster
 
-**Physical proof.** The included A0_Poster_Master.pdf is an exact-size blank reference. The SVG is a vector alternative that can be dragged into Figma. The development plugin creates editable text if SVG import outlines text on your device. In PDF properties confirm 1189 × 841 mm in landscape. For a small proof, print on A4 using Fit. For the exhibition ask the print shop for A0 at actual size.
+1. Enter the project title and agreed author order. Under the title, identify the help you received and each author’s work. The [course acknowledgement and honor pledge](https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/project-starter/Acknowledgement_and_Honor_Pledge.md) give wording to adapt.
+2. Replace the pale figure panel with one legible chart, table, or other piece of evidence. Label its units, comparison and source. State a finding, a limitation, and the next test. A proposed result should be labeled as such.
+3. Add the full organization repository and authorized data URLs, exact versions, citations, visual permissions, and applicable statements. Align the contribution descriptions in the poster, README and report.
+4. Open the exported PDF’s page properties and confirm **1189 × 841 mm** before sending it to print. For the class exhibition use A0 at actual size. An A4 proof can use Fit.
 
-**Ten-minute demonstration.** Open the filled A0 example and the repository walkthrough.
+### Downloadable copies
 
-Completed example poster: https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/collaborative-learning/exhibitions/A0_Worked_Example.pdf  
-Repository walkthrough: https://github.com/sunshineluyao/ml4ss/tree/week6-frontier-studio/modules/06-frontier-methods/project-starter  
-Find Table 3, reproduce the two gains, and place one result in the poster. Label its measure, unit, test set and source. State a boundary and a next test. Check agreement between the caption, report and exact repository/data versions.
-
-**Footer.** Credit feedback with permission, name author contributions, include the course-project disclaimer, integrity pledge and Responsible AI/Open Science statements, and cite the source of each borrowed item. Give full GitHub and Hugging Face URLs with their versions. A short footer may point to the full approved statements in the README. Restrict a private link to the authorized class audience. Prior course example: https://github.com/Rising-Stars-by-Sunshine/Tianji_Sun_Stats201_FinalProject
+The companion files include an exact-size print PDF, a fully editable one-slide PowerPoint, and an SVG. The team can replace the adjacent image in the [universal project README](https://github.com/sunshineluyao/ml4ss/blob/final-project-annotated-example/README.md) with its own poster preview. The [completed teaching poster](https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/collaborative-learning/exhibitions/A0_Worked_Example.pdf) demonstrates the energy-ad comparison. All shapes in the blank master are original layout geometry. It uses the open Nunito font. https://github.com/google/fonts/tree/main/ofl/nunito
