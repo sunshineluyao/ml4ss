@@ -43,3 +43,7 @@
 
 ## References
 [Full citations and URLs for original research, data, methods, external assets and any adapted code.]
+
+## See one finished example
+
+The [worked example](Worked_Example.md) uses [a small plotting script](reproduce_figure.py) and a [completed A0 poster](https://github.com/sunshineluyao/ml4ss/blob/week6-frontier-studio/collaborative-learning/exhibitions/A0_Worked_Example.pdf). Replace the demonstration with your team’s evidence when copying this starter.
