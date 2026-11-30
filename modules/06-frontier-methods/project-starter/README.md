@@ -2,46 +2,97 @@
 
 ## Acknowledgements and author contributions
 
-[Credit the people, communities, hosts, funders, data creators, and design contributors who supported this work, as applicable. Identify what each contributed and include any requested attribution.]
+<img align="right" width="172" src="assets/dku-signature-white.png" alt="Duke Kunshan University, 昆山杜克大学">
 
-[Name each author and describe their actual contributions. Identify shared roles where appropriate, confirm the wording with the people credited, and use the same contributions on page 1 of the report.]
+**Course submission.** Submitted to STATS 201 Introduction to Machine Learning for Social Science, instructed by Prof. Luyao (Sunshine) Zhang, Duke Kunshan University.
+
+**Project acknowledgement.** This project began in STATS 201, Machine Learning for Social Science, at Duke Kunshan University. We thank Prof. Luyao Zhang, our course instructor and research mentor, for [guidance]. We thank Shilin Ou for [seminar insight] and [classmate name(s)] for [oral feedback, handwritten notes, a reference answer or other validation check] that helped us [revision].
+
+**Team contribution statement.** [Author name or initials] [role and actual work]. [Author name or initials] [role and actual work]. [Identify shared work, who verified the main result, and who approved this version. A solo author describes their own work.]
+
+[Keep the credits that apply, name what the help changed, and ask permission before naming peers in public. Match the author note on page 1 of your paper.] [CRediT contributor roles](https://credit.niso.org/contributor-roles/)
+
+<br clear="all">
 
 ## Poster
 
-![\[Describe the project poster\]](poster.png)
+[![A0 exhibition poster preview. Replace with a description of your own finding.](poster.png)](poster.pdf)
 
-[Replace the image beside this README with an export of your poster. Edit its image description and give the full links to the print-ready poster and editable design.]
+[Open the A0 poster PDF](poster.pdf) · **Editable team design** [paste the Canva or Figma design URL]. [Replace both poster files with your own A0 landscape poster, 1189 × 841 mm. Preserve the filenames or update both links. The preview should open the actual PDF.]
 
-## Research question and contribution
+Make your team copy from the [A0 Canva master](https://www.canva.com/d/g3_DHmhSQvcUA-y) or the [A0 Figma master](https://www.figma.com/design/UMcYzFg97nLXCoVIBKMOFN?node-id=1-2).
 
-[State the question, whom it matters to, and what your study adds. Identify the main finding or clearly mark the project’s current stage.]
+## Table of contents
 
-## Materials and methods
+[Question and contribution](#question-and-contribution) · [Data and paper](#data-and-paper) · [Method map](#method-map) · [Frontier comparison](#frontier-comparison) · [Findings and reproduction](#findings-and-reproduction) · [Roadmap and SDG](#roadmap-and-sdg) · [Review and revisions](#review-and-revisions) · [Learning and handoff](#learning-and-handoff) · [Statements and references](#statements-and-references)
 
-[Describe the evidence, its source and version, the unit of analysis, and any access or reuse conditions. Explain how the design answers the question. Identify the comparison, assumptions, and evaluation criteria where relevant.]
+## Question and contribution
 
-## Findings and limitations
+[State the social-science question, population and intended beneficiary. Identify the closest published work and the contribution. Distinguish what you observed from a published result or a proposed test.]
 
-[Report the evidence supporting your main claim. Link to the figure, table, or other output that supports it. Explain uncertainty, limitations, and the scope of the conclusion.]
+**Project paper.** [Full URL to your report or public manuscript and version.] **Project repository.** [Full course-organization GitHub URL and release tag or commit.]
 
-## Reproduce or inspect the work
+## Data and paper
 
-[Link to the report, code, data, design diagram, and other materials used. Give stable versions and explain any access restrictions.]
+| Major dataset | Hugging Face dataset and revision | Associated dataset paper | Scope and reuse |
+|---|---|---|---|
+| [Name] | [Full dataset-card URL and revision] | [Authors, year, title, venue and DOI or stable URL] | [Unit, dates, population, license or access conditions] |
 
-[State the prerequisites, starting location, exact steps or commands, and the expected output. Explain how a reader can check one result.]
+[Repeat for each major dataset. If its creators identify no associated paper, say so and give the official dataset citation. Explain how one observation becomes a measure and how you checked validity.]
 
-## Future research roadmap
+## Method map
 
-[Describe the next question or test, why it follows from your evidence, and what result would change your interpretation.]
+[![Appendix A. Replace this diagram with your own project method map.](assets/Appendix_A_Method_Map.png)](assets/Appendix_A_Method_Map.png)
 
-## Responsible AI and open science
+[Open the GitHub map](assets/Appendix_A_Method_Map.png) · [Download the editable draw.io starter](assets/Appendix_A_Method_Map.drawio) · **Shared diagram** [paste the class-accessible view URL for your team’s draw.io, Excalidraw or equivalent diagram].
 
-[Describe any AI assistance or non-use, human checks, and accountability for the work. Identify which materials can be shared, where to find them, and which restrictions or licenses apply.]
+[Replace the image and editable file with your own Appendix A. Trace the question through measurement, empirical purpose, method, evaluation and revision. Give the version, key assumption and figure credit. Share the editing URL with your team and instructor on Ed.]
 
-## Disclaimer and integrity statement
+## Frontier comparison
 
-[State the project’s purpose and scope. Include the applicable disclaimer and an integrity statement the authors have reviewed and can affirm.]
+[Name the conventional baseline and the frontier technology. Identify what changes and which cases, target, split and resource budget stay fixed.]
 
-## References and asset permissions
+| Metric and unit | Preferred direction | Baseline | Frontier method | Evidence and limit |
+|---|---|---|---|---|
+| [Metric 1] | [Higher or lower] | [Value] | [Value] | [Observed, published or proposed] |
+| [Metric 2] | [Higher or lower] | [Value] | [Value] | [Source, uncertainty or trade-off] |
 
-[Provide full citations and stable URLs or identifiers for sources, tools, and third-party visuals. Record the creator, license or permission, and any modifications where applicable.]
+[Describe the conditions under which you would retain the baseline or adopt the frontier method. For unrun tests, label the plan and leave outcomes unclaimed.]
+
+## Findings and reproduction
+
+[Give the main finding, whom it applies to and the most important limitation. Link a numbered figure or table to the data, code and exact output.]
+
+| To reproduce one result | Project instructions |
+|---|---|
+| Start | [Environment, dependencies, versions and hardware if material] |
+| Run | [Exact command or notebook and entry cell, input data revision, expected runtime] |
+| Check | [Expected output, location and verification check] |
+
+## Roadmap and SDG
+
+[Appendix B. Start with the limitation or feedback that changed your roadmap. For data and measurement, explanation, prediction, causal inference, optimization and frontier methods, give the next question, data or design, and evaluation check. Develop one feasible frontier test with a decision rule, owner and next step.]
+
+[Identify a UN Sustainable Development Goal and target, stakeholder, measurable indicator, and trade-off. Distinguish a potential contribution from an outcome you measured.]
+
+## Review and revisions
+
+[Appendix C. Summarize the review you gave and received and the substantial changes across the paper, figures, appendices, statements, code, dataset, teaching unit and poster. For each point, link the decision and reason to the change, exact location, and verification or open next step. Group reviewed parts you retained with a reason. Keep identifiable private evaluations in the class channel.]
+
+## Learning and handoff
+
+[Final Appendix D includes each author’s intellectual and professional growth reflection plus exactly two poster URLs. Explain how a pedagogy practice or learning-pathway milestone changed an independent research decision. Identify an artifact, its intended audience and its next use. Link the reusable teaching unit in this repository, its intended learner, one activity and an answer or check.]
+
+## Statements and references
+
+**Course-project disclaimer.** The authors are responsible for the analysis and interpretations in this student project. [Add project-specific scope or limitations.]
+
+**Responsible AI.** [State permitted AI use or non-use, the task, material outputs, who verified them and how.]
+
+**Open science.** [Name the available materials, versioned links, licenses, access restrictions, and how a reader can reproduce a figure.]
+
+**Individual honor pledge.** I have neither given nor received any unacknowledged aid on this project. [Each author affirms individually with name and date.]
+
+**References and visual permissions.** [Give complete citations with DOIs or stable URLs. Credit datasets, code and visuals with creator, source, license or permission and any modifications.]
+
+**University mark.** Duke Kunshan University supplies the bilingual mark. It identifies the course affiliation. DKU retains the rights to its logo. [DKU Communications and Brand Identity Guide](https://www.dukekunshan.edu.cn/media/) · [Original logo artwork](https://www.dukekunshan.edu.cn/images/uploads/2021/08/large_dku-Logo-e1649298929570.png)
