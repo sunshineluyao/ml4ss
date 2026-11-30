@@ -2,7 +2,9 @@
 
 [Open the Week 6 notebook in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_frontier_comparisons.ipynb)
 
-Begin with a familiar social science question. Can a reviewer detect environmental framing in energy advertising? Use the published training labels to fit a majority baseline. Compare it with vision-language systems on the same YouTube split. Then use a single-component ablation to isolate the value of retrieving a similar example. The resource count is labeled examples per query. Runtime and API cost remain unmeasured.
+**Start here.** On 193 held-out YouTube ads, a simple majority rule learned from training labels scores **56.9 micro-F1, 24.0 macro-F1 and 0.0 worst-label F1**. A one-example Qwen2.5-VL 32B vision–language model using video, transcript and similar-example retrieval scores **66.2, 61.1 and 45.8**, respectively. Higher is better. The one-example model uses one labeled example per query. Runtime and API cost are unmeasured.
+
+**Isolate retrieval.** Keep the model and one-example budget fixed and change only the example-selection rule. Within-platform micro-F1 moves **64.0 → 66.2 on YouTube (+2.2 percentage points)** and **59.1 → 70.5 on Facebook (+11.4)**. The first comparison evaluates two complete systems. The second tests a component within one system. The notebook computes the majority baseline and reconstructs the published model results on CPU.
 
 1. Review TP, FP, FN, precision, recall, and micro- versus macro-F1. The baseline fits the training counts for six frames. Its pooled F1 is about 56.9% even though it misses every observed Environment label.
 2. Read Morio et al., Tables 2–4. Their retrieval-on/off test changes YouTube micro-F1 by 2.2 percentage points and Facebook by 11.4. The two platforms have different label schemes.
