@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Times New Roman",Times,serif;color:#19332e;background:#f3f6f2;font-size:16px;line-height:1.38}
+main{border:1px solid #c6d6cb;padding:15px 19px 13px;border-radius:5px}
+h2{font-size:20px;margin:0 0 3px;line-height:1.18}
+p{margin:0 0 9px}
+.chart{display:grid;gap:7px;margin:12px 0}
+.row{display:grid;grid-template-columns:minmax(125px,1.35fr) minmax(65px,1fr) minmax(80px,1fr);gap:12px;align-items:center}
+.label{color:#334d44}
+.track{height:7px;background:#d5dfd6;border-radius:8px;overflow:hidden}
+.fill{display:block;height:100%;background:#758079;border-radius:8px}
+.after .fill{background:#146354}
+.value{font-variant-numeric:tabular-nums;font-weight:bold}
+.result{color:#145b4c;font-weight:bold;margin:6px 0}
+.note{color:#45544b;font-size:14px;margin:7px 0 0}
+.baseline{margin:9px 0}
+button{font:inherit;font-weight:bold;background:white;color:#145b4c;border:1px solid #66877c;border-radius:4px;padding:5px 11px;cursor:pointer}
+button:focus-visible{outline:3px solid #966213;outline-offset:2px}
+button:hover{background:#e1eee8}
+[hidden]{display:none!important}
+@media(max-width:510px){main{padding:12px}.row{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.row .track{grid-column:1 / -1;grid-row:2}.row .value{grid-column:2;grid-row:1}}
+@media print{button{display:none}#after[hidden]{display:block!important}}

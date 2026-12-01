@@ -1,0 +1,33 @@
+Synthetic data | Can synthetic answers make a small survey more informative?
+
+Krsteski and colleagues wanted to estimate how many calories people consumed per day, on average. A language model generated answers from respondent profiles. The researchers used real responses to correct the combined estimate and checked whether it was more precise.
+
+Human answers only — 100 real respondents supplied the reference estimate.
+Human + synthetic answers — With the same 100 people, the corrected estimate gained 14.19% in effective sample size on the US nutrition survey (NHANES).
+
+Effective sample size tells us how many human responses would give comparable precision.
+
+Formula
+$$n_{\mathrm{effective}}=100\left(1+\frac{14.19}{100}\right)\approx114$$
+
+Python
+people = 100
+gain = 14.19 / 100
+print(round(people * (1 + gain)))
+Output: 114
+
+Web comparison
+Both estimates use the same 100 respondents. Reveal how much precision the synthetic answers added.
+
+Poll
+What does “about 114” mean in this comparison?
+A. The estimate had about the precision of a human-only survey with 114 respondents.
+B. The researchers recruited 14 more people for the second estimate.
+C. The language model correctly predicted the answers of 114 people.
+
+Takeaway
+If collecting more responses is difficult, try adding synthetic answers. Use real responses to correct the estimate and check how much precision you gain.
+
+Reference
+Krsteski, S., Russo, G., Chang, S., West, R., & Gligorić, K. (2026). Valid survey simulations with limited human data: The roles of prompting, fine-tuning, and rectification. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, Volume 1: Long Papers, 10887–10906. Table 2, NHANES column.
+https://aclanthology.org/2026.acl-long.498.pdf#page=7

@@ -1,0 +1,33 @@
+Evaluation | Can better questions reveal differences in the values models express?
+
+Yao and colleagues changed the questions used to compare language models. AdAEM used earlier model replies to write follow-up questions. Five human judges scored how well the new questions and general human-written questions could bring out different values.
+
+General human-written questions — Judges gave them an average value-elicitation score of 1.47.
+AdAEM-generated questions — On the same 1–3 scale, judges gave the new questions an average of 2.24.
+
+Value elicitation means how well a question can bring out different priorities. A higher human rating is better.
+
+Formula
+$$\Delta_{\mathrm{rating}}=2.24-1.47=0.77\ \text{points}$$
+
+Python
+general = 1.47
+follow_up = 2.24
+print(round(follow_up - general, 2), "points")
+Output: 0.77 points
+
+Web comparison
+Keep the judges’ 1–3 rating scale fixed and reveal the score for the adaptively generated questions.
+
+Poll
+What received the higher score of 2.24?
+A. The ethical behavior of the language models after training.
+B. The AdAEM questions’ ability to bring out different values, as judged by people.
+C. The agreement among the five judges about which value people should hold.
+
+Takeaway
+You can improve a study by changing what you ask the models. Choose what a good question should reveal, then have people rate the old and new questions on that same scale.
+
+Reference
+Yao, J., Duan, S., Yi, X., Xu, D., Zhang, P., Lu, T., Gu, N., Dou, Z., & Xie, X. (2026). AdAEM: An adaptively and automated extensible measurement of LLMs’ value difference. International Conference on Learning Representations. Table 9, Appendix C.10.
+https://proceedings.iclr.cc/paper_files/paper/2026/file/4ae68faac832703b93c03887f28c6fbd-Paper-Conference.pdf#page=33

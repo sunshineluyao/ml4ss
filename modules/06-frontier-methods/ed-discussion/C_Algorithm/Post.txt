@@ -1,0 +1,33 @@
+Algorithm | Does a learned model recover missing trips more accurately?
+
+Yang and colleagues asked how many trips people made between Boston neighborhoods when only some travel records were available. They compared a simple model based on population and distance with neuroGravity, a model that learns travel patterns. They checked both against the same recorded trips.
+
+Classical gravity model — Fit to the recorded travel flows was R² = 0.59.
+neuroGravity — On the same Boston comparison, fit rose to R² = 0.77.
+
+R² measures how closely the estimates fit the variation in observed trips. Higher is better in this comparison.
+
+Formula
+$$\Delta R^2=0.77-0.59=0.18$$
+
+Python
+gravity = 0.59
+neurogravity = 0.77
+print(round(neurogravity - gravity, 2))
+Output: 0.18
+
+Web comparison
+Keep the observed travel flows fixed and reveal the fit of the learned model.
+
+Poll
+Which finding supports the algorithm upgrade?
+A. The city recorded 18% more trips after adopting the model.
+B. The difference proves the learned model works equally well in every city.
+C. The learned model fit the same recorded Boston travel flows more closely.
+
+Takeaway
+Keep the social question, test data and metric fixed when you change algorithms. A comparison with a simple baseline tells you what the learned model added.
+
+Reference
+Yang, J., Huang, S., Huang, Z., Jin, Y., Yang, X., González, M. C., & Xu, Y. (2026). Transferable human mobility network reconstruction with neuroGravity. Nature Computational Science, 6, 630–641. Figure 3d–e.
+https://arxiv.org/html/2604.23678v1#Sx10.fig3

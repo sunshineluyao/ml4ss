@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Keep the number of real respondents fixed</title><style>*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Times New Roman",Times,serif;color:#19332e;background:#f3f6f2;font-size:16px;line-height:1.38}
+main{border:1px solid #c6d6cb;padding:15px 19px 13px;border-radius:5px}
+h2{font-size:20px;margin:0 0 3px;line-height:1.18}
+p{margin:0 0 9px}
+.chart{display:grid;gap:7px;margin:12px 0}
+.row{display:grid;grid-template-columns:minmax(125px,1.35fr) minmax(65px,1fr) minmax(80px,1fr);gap:12px;align-items:center}
+.label{color:#334d44}
+.track{height:7px;background:#d5dfd6;border-radius:8px;overflow:hidden}
+.fill{display:block;height:100%;background:#758079;border-radius:8px}
+.after .fill{background:#146354}
+.value{font-variant-numeric:tabular-nums;font-weight:bold}
+.result{color:#145b4c;font-weight:bold;margin:6px 0}
+.note{color:#45544b;font-size:14px;margin:7px 0 0}
+.baseline{margin:9px 0}
+button{font:inherit;font-weight:bold;background:white;color:#145b4c;border:1px solid #66877c;border-radius:4px;padding:5px 11px;cursor:pointer}
+button:focus-visible{outline:3px solid #966213;outline-offset:2px}
+button:hover{background:#e1eee8}
+[hidden]{display:none!important}
+@media(max-width:510px){main{padding:12px}.row{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.row .track{grid-column:1 / -1;grid-row:2}.row .value{grid-column:2;grid-row:1}}
+@media print{button{display:none}#after[hidden]{display:block!important}}
+</style></head><body><main><h2>Keep the number of real respondents fixed</h2><p>Both estimates use the same 100 respondents. Reveal how much precision the synthetic answers added.</p><div class="chart"><div class="row"><span class="label">Human answers only</span><span class="track" aria-hidden="true"><span class="fill" style="width:83.333%"></span></span><span class="value">100 effective respondents</span></div></div><button type="button" aria-controls="after" aria-expanded="false" data-reveal>Add corrected synthetic answers</button><div id="after" hidden><div class="chart"><div class="row after"><span class="label">Human + corrected synthetic answers</span><span class="track" aria-hidden="true"><span class="fill" style="width:95.158%"></span></span><span class="value">≈114 effective respondents</span></div></div><p class="result">The paper reports a 14.19% gain in effective sample size for this nutrition estimate.</p></div><p class="note">Table 2 · NHANES · Persona-guided generation with tuned correction</p></main><script>(function () {
+  function setUp() {
+    const button = document.querySelector("[data-reveal]");
+    const result = document.getElementById("after");
+    if (!button || !result || button.dataset.ready) return;
+    button.dataset.ready = "true";
+    const original = button.textContent;
+    button.addEventListener("click", function () {
+      const open = result.hidden;
+      result.hidden = !open;
+      button.setAttribute("aria-expanded", String(open));
+      button.textContent = open ? "Hide the comparison" : original;
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setUp);
+  else setUp();
+})();
+</script></body></html>

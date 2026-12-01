@@ -1,0 +1,17 @@
+(function () {
+  function setUp() {
+    const button = document.querySelector("[data-reveal]");
+    const result = document.getElementById("after");
+    if (!button || !result || button.dataset.ready) return;
+    button.dataset.ready = "true";
+    const original = button.textContent;
+    button.addEventListener("click", function () {
+      const open = result.hidden;
+      result.hidden = !open;
+      button.setAttribute("aria-expanded", String(open));
+      button.textContent = open ? "Hide the comparison" : original;
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setUp);
+  else setUp();
+})();

@@ -8,6 +8,8 @@ The diagram follows the classroom whiteboard. Each case below shows what changes
 
 [Open the complete Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_frontier_comparisons.ipynb) · [Open the standalone AdAEM demo](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_adaem_demo.ipynb) · [Formal bibliography and reading guide](Week6_Frontier_Papers.md#bibliography)
 
+[Open the four paper-based Ed Discussion activities](ed-discussion/README.md) to explore how a new technology can change a research question, survey data, an algorithm or the way a study is evaluated.
+
 | Choose a route | Run the example |
 |---|---|
 | [1 · Social science question](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/week6-frontier-studio/modules/06-frontier-methods/week06_frontier_comparisons.ipynb#scrollTo=wk6-route-question) | Turn a satisfaction question into a test of whose service problems a screen overlooks. |
