@@ -75,7 +75,7 @@ The tutorial includes motivation, philosophical and mathematical definitions, ps
 | `modules/03-prediction/` | Week 3 robot completion and held-out evaluation. |
 | `modules/04-causal-inference/` | Week 4 difference-in-differences, causal graphs and a comparison with prediction. |
 | [05 Optimization](modules/05-optimization/README.md) | From the [Week 5 tax exercise](modules/08-innovation/README.md) to a sequential lending policy with EconGym, Gymnasium, and PPO. [Open in Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/05-optimization/01_rl_economic_policy_econgym.ipynb) |
-| `modules/06-frontier-methods/` | Future evaluation of emerging methods. |
+| [06 Frontier methods](modules/06-frontier-methods/) | Week 6 · Four papers on research questions, synthetic data, algorithms and evaluation. [Open the tutorial in Google Colab](https://colab.research.google.com/github/sunshineluyao/ml4ss/blob/main/modules/06-frontier-methods/week06_four_frontier_routes.ipynb). |
 | `modules/07-evaluation/` | Week 3 TabArena case and standalone Colab for evaluating prediction methods. |
 | `modules/08-innovation/` | Week 5 tutorial on matching questions to methods and revising a project design. |
 
